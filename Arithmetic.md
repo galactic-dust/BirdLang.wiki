@@ -29,7 +29,7 @@ You can change the order of operations with parentheses:
 
 _Example:_
 ```cpp
-(2 + 3) * 4
+> (2 + 3) * 4
 20
 ```
 
@@ -38,12 +38,12 @@ Unary operators are supported for numbers
 
 _Example:_
 ```cpp
--5 + 8
+> -5 + 8
 3
 ```
 
 _Example:_
 ```cpp
---5 + 8
+> --5 + 8
 13
 ```
