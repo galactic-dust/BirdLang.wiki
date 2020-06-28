@@ -1,1 +1,49 @@
-Arithmetic
+### Types
+Bird lang uses dynamic typing to determine the types of the numbers.\
+A number can either be an integer or float.\
+Some operations may convert the type to avoid losing precision during computations.
+
+_Example:_
+```cpp
+> 1 / 2
+0.500000
+```
+
+### Basic operations
+Bird Lang provides basic arithmetic operations between numbers such as:
+- add
+- subtract
+- divide
+- multiply
+- power
+
+_Example:_
+```cpp
+> 2 + 3 - 4 * 5 ^ 6
+-62495.000000
+```
+
+### Operator precedence
+The natural mathematic order of operations such à multiply or divide are taken into account.\
+You can change the order of operations with parentheses:
+
+_Example:_
+```cpp
+(2 + 3) * 4
+20
+```
+
+### Unary Operators
+Unary operators are supported for numbers
+
+_Example:_
+```cpp
+-5 + 8
+3
+```
+
+_Example:_
+```cpp
+--5 + 8
+13
+```
