@@ -47,3 +47,15 @@ _Example:_
 > --5 + 8
 13
 ```
+
+### Mathematical constants
+Bird Lang contains the following constants:
+
+| Name          | Value             | Explanation             |
+| ------------- | ----------------- | ----------------------- |
+| PI            | 3.141592653589793 | The traditionnal number |
+| TAU           | 6.283185307179586 | Two times pi            |
+| PHI           | 1.618033988749895 | The golden ratio        |
+| EULER         | 2.718281828459045 | Euler’s number          |
+| SQRT1_2       | 0.707106781186547 | Square root of 1 / 2    |
+| SQRT2         | 1.414213562373095 | Square root of 2        |
