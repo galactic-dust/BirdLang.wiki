@@ -16,11 +16,12 @@ Bird Lang provides basic arithmetic operations between numbers such as:
 - divide
 - multiply
 - power
+- modulus
 
 _Example:_
 ```cpp
-> 2 + 3 - 4 * 5 ^ 6
--62495.000000
+> 1 + 2 % 3 - 4 * 5 / 6 ^ 7
+2.999928
 ```
 
 ### Operator precedence
