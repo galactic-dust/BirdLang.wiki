@@ -23,7 +23,7 @@ You can check the difference of two factors using the `!=` operator:
 _Example:_
 ```cpp
 > 1.618 != 1.6
-false
+true
 ```
 
 ### Greater than
