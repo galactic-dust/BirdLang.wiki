@@ -19,16 +19,6 @@ _Example:_
 5
 ```
 
-### Access
-You can access variables just by refering to its identifier:
-_Example:_
-```js
-> var a = 2
-2
-> a + 3
-5
-```
-
 ### Algebra
 Like in algebra, you can use variables to do various types of operations, 
 like using them with expressions, comparison and so on...
