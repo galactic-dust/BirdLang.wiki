@@ -11,12 +11,16 @@ _Example:_
 
 ### Basic operations
 Bird Lang provides basic arithmetic operations between numbers such as:
-- add
-- subtract
-- divide
-- multiply
-- power
-- modulus
+
+| Name          |  Symbol  |
+| ------------- | -------- |
+| Add           |     +    |
+| Subtract      |     -    |
+| Divide        |     /    |
+| Multiply      |     *    |
+| Power         |     ^    |
+| Modulus       |     %    |
+
 
 _Example:_
 ```coffee
