@@ -4,7 +4,7 @@ Bird Lang supports variables to store numbers or boolean values.
 You can assign variables with the `var` keyword:
 
 _Example:_
-```coffee
+```js
 > var a = 2
 2
 ```
@@ -13,7 +13,7 @@ _Example:_
 You can access variables just by refering to its identifier:
 
 _Example:_
-```coffee
+```js
 > a + 3
 5
 ```
