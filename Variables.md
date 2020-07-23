@@ -23,15 +23,15 @@ Like in algebra, you can use variables to do various types of operations,
 like using them with expressions, comparison and so on...
 
 _Example:_
-```coffee
+```js
 > var a = 2
 2
 ```
-```coffee
+```js
 > var b = 4
 4
 ```
-```coffee
+```js
 > var c = a * b
 8
 ```
