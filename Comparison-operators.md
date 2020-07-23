@@ -13,7 +13,7 @@ Bird Lang contains the following operators:
 You can check the quality of two factors using the `==` operator:
 
 _Example:_
-```cpp
+```coffee
 > 3.14159265 == PI
 true
 ```
@@ -21,7 +21,7 @@ true
 You can check the difference of two factors using the `!=` operator:
 
 _Example:_
-```cpp
+```coffee
 > 1.618 != 1.6
 true
 ```
@@ -30,7 +30,7 @@ true
 You compare the greatest factor using the `>` operator:
 
 _Example:_
-```cpp
+```coffee
 > 1 > 2
 false
 ```
@@ -39,7 +39,7 @@ false
 You compare the lowest factor using the `<` operator:
 
 _Example:_
-```cpp
+```coffee
 > 1 < 2
 true
 ```
@@ -48,7 +48,7 @@ true
 You compare the greatest or equal factor using the `>=` operator:
 
 _Example:_
-```cpp
+```coffee
 > 1 >= 2
 false
 ```
@@ -57,7 +57,7 @@ false
 You compare the lowest or equal factor using the `>=` operator:
 
 _Example:_
-```cpp
+```coffee
 > 1 <= 2
 true
 ```
