@@ -8,17 +8,21 @@ All the operators can be used with numbers or variables:
 ### And & Or
 
 _Example with numbers:_
-```cpp
+```coffee
 > 1 and 2 or 2 and 3
 false
 ```
 
 _Example with variables:_
-```cpp
+```coffee
 > var a = 2
 2
+```
+```coffee
 > var b = 3
 3
+```
+```coffee
 > a or b and b or a
 true
 ```
@@ -27,9 +31,11 @@ true
 You can reverse a value using the `not` operator:
 
 _Example with numbers:_
-```cpp
+```coffee
 > not 1
 0
+```
+```coffee
 > not 0
 1
 ```
@@ -37,11 +43,15 @@ _Example with numbers:_
 You can reverse a value using the `not` operator.
 
 _Example with variables:_
-```cpp
+```coffee
 > var a = 2
 2
+```
+```coffee
 > var b = 2
 2
+```
+```coffee
 > not a - b
 1
 ```
