@@ -7,7 +7,7 @@ Bird Lang supports conditionnal statements with the following keywords:
 Use the `if` statement to specify a block of code to be executed if a condition is `true`:
 
 _Example:_
-```js
+```coffee
 > if 1 < 2 then true
 true
 ```
@@ -16,7 +16,7 @@ true
 Use the `else` statement to specify a block of code to be executed if the condition is `false`:
 
 _Example:_
-```js
+```coffee
 > if 1 > 2 then true else false
 false
 ```
@@ -25,7 +25,7 @@ false
 Use the `elseif` statement to specify a new condition if the first condition is `false`:
 
 _Example:_
-```cpp
-> if 1 == 2 then true elseif 2==2 then 2 else false
+```coffee
+> if 1 == 2 then true else if 2==2 then 2 else false
 2
 ```
