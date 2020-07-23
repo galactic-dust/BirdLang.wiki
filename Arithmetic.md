@@ -4,7 +4,7 @@ A number can either be an integer or float.\
 Some operations may convert the type to avoid losing precision during computations.
 
 _Example:_
-```cpp
+```coffee
 > 1 / 2
 0.500000
 ```
@@ -19,7 +19,7 @@ Bird Lang provides basic arithmetic operations between numbers such as:
 - modulus
 
 _Example:_
-```cpp
+```coffee
 > 1 + 2 % 3 - 4 * 5 / 6 ^ 7
 2.999928
 ```
@@ -29,7 +29,7 @@ The natural mathematic order of operations such à multiply or divide are taken 
 You can change the order of operations with parentheses:
 
 _Example:_
-```cpp
+```coffee
 > (2 + 3) * 4
 20
 ```
@@ -38,13 +38,13 @@ _Example:_
 Unary operators are supported for numbers
 
 _Example:_
-```cpp
+```coffee
 > -5 + 8
 3
 ```
 
 _Example:_
-```cpp
+```coffee
 > --5 + 8
 13
 ```
