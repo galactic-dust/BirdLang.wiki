@@ -20,7 +20,7 @@ _Example:_
 
 ### Algebra
 Like in algebra, you can use variables to do various types of operations, 
-like using them with expressions, comparison and so on...
+like using them with expressions, comparison etc...
 
 _Example:_
 ```js
